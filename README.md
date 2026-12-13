@@ -6,7 +6,7 @@ Prosta i intuicyjna aplikacja mobilna na system Android, stworzona w języku Kot
 
 ## Demo / Prezentacja działania
 
-Poniższa animacja przedstawia pełny cykl pracy w aplikacji (od konfiguracji sesji treningowej po aktywny monitoring): od uruchomienia aplikacji i wprowadzenia parametrów brzegowych (dolnej oraz górnej granicy prędkości w km/h), przez inicjalizację nasłuchiwania modułu _GPS_, aż po bieżącą kalkulację tempa w czasie rzeczywistym. W trakcie prezentacji zademonstrowano reakcję systemu na poszczególne stany telemetryczne: przekroczenie dolnego progu prędkości (ostrzeżenie o konieczności przyspieszenia), przekroczenie pułapu maksymalnego (alert o zbyt szybkim biegu) oraz stabilny bieg w zdefiniowanym korytarzu prędkości, w którym powiadomienia są automatycznie wyciszane.
+Poniższa animacja przedstawia pełny cykl pracy w aplikacji (od konfiguracji sesji treningowej po aktywny monitoring): od uruchomienia aplikacji i wprowadzenia parametrów brzegowych (dolnej oraz górnej granicy prędkości w km/h), przez inicjalizację nasłuchiwania modułu GPS, aż po bieżącą kalkulację tempa w czasie rzeczywistym. W trakcie prezentacji zademonstrowano reakcję systemu na poszczególne stany telemetryczne: przekroczenie dolnego progu prędkości (ostrzeżenie o konieczności przyspieszenia), przekroczenie pułapu maksymalnego (alert o zbyt szybkim biegu) oraz stabilny bieg w zdefiniowanym korytarzu prędkości, w którym powiadomienia są automatycznie wyciszane.
 
 <p align="center">
   <img src="docs/gifs/demo.gif" alt="Prezentacja działania Asystenta Tempa Biegu" width="650">
