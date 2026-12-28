@@ -94,7 +94,7 @@ Dzięki temu biegacz nie musi stale patrzeć na ekran telefonu, skupiając się 
 ## Technologie i narzędzia
 
 * **Język programowania:** [Kotlin](https://kotlinlang.org/)
-* **Platforma docelowa:** Android (`minSdkVersion`: API 19 / KitKat, targetSdkVersion: API 34 / Android 14)
+* **Platforma docelowa:** Android (`minSdkVersion`: API 19 / KitKat, `targetSdkVersion`: API 34 / Android 14)
 * **Wzorzec architektoniczny / UI:** Single Activity (`MainActivity`), Android Data Binding
 * **Komponenty systemowe i biblioteki:**
   * `Android Location (LocationManager, LocationListener)` - śledzenie lokalizacji i wyliczanie prędkości,
